@@ -1,6 +1,5 @@
 {
   "user": {
-    "description": "lzve,living-the,life/roblox",
     "created": "2023-09-15T03:17:43.2Z",
     "isBanned": false,
     "externalAppDisplayName": null,
@@ -41,7 +40,7 @@
           "displayName": "AlreadyArrivedHolder"
         },
         "shout": null,
-        "memberCount": 1679471,
+        "memberCount": 1681101,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -66,7 +65,7 @@
           "displayName": "chillthrill709"
         },
         "shout": null,
-        "memberCount": 18835955,
+        "memberCount": 18838617,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -91,7 +90,7 @@
           "displayName": "UltrawGames"
         },
         "shout": null,
-        "memberCount": 795760,
+        "memberCount": 796036,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -117,7 +116,7 @@
           "displayName": "Games"
         },
         "shout": null,
-        "memberCount": 13567290,
+        "memberCount": 13567832,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -132,5 +131,5 @@
       "isPrimaryGroup": true
     }
   ],
-  "updated": "2026-12-08T09:28:18.764896Z"
+  "updated": "2026-12-08T22:57:04.012655Z"
 }
