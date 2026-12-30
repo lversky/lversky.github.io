@@ -30,6 +30,32 @@
   "groups": [
     {
       "group": {
+        "id": 138569673,
+        "name": "LethaIStudios",
+        "description": "Welcome to LethalStudios! We make games full of big progression and crazy upgrades.\n\n\ud83d\udcbb Build a Crypto Farm (NEW): start in a dorm with one laptop and build mining rigs part by part until you own a bunker full of them. Crack the code on Dusty Dave's lost drive, survive blackouts and UFOs on Rig Street, and join live events every 30 minutes.\n\n\ud83e\udd5a Slingshot Eggs for Animals: sling eggs across the map, hatch GIANT animals and chase the 1 in 1,000,000,000 Celestial.\n\nJoin the group for FREE 2x mining every day in Build a Crypto Farm!\nBe kind and have fun. Suggestions are always welcome!",
+        "owner": {
+          "hasVerifiedBadge": false,
+          "userId": 5652111264,
+          "username": "bruhmomento12612",
+          "displayName": "lethalosu"
+        },
+        "shout": null,
+        "memberCount": 43761,
+        "isBuildersClubOnly": false,
+        "publicEntryAllowed": true,
+        "hasVerifiedBadge": false,
+        "hasSocialModules": true
+      },
+      "role": {
+        "id": 12884901889,
+        "name": "Member",
+        "rank": 1,
+        "isBase": true,
+        "color": 0
+      }
+    },
+    {
+      "group": {
         "id": 34669206,
         "name": "Improved Tycoons",
         "description": "",
@@ -40,7 +66,7 @@
           "displayName": "Tijoro"
         },
         "shout": null,
-        "memberCount": 1665034,
+        "memberCount": 1671368,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -65,7 +91,7 @@
           "displayName": "JonathanPorkJunior"
         },
         "shout": null,
-        "memberCount": 65417,
+        "memberCount": 65879,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": false,
@@ -91,7 +117,7 @@
           "displayName": "Doub"
         },
         "shout": null,
-        "memberCount": 2139,
+        "memberCount": 2195,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": false,
@@ -117,7 +143,7 @@
           "displayName": "AlreadyArrivedHolder"
         },
         "shout": null,
-        "memberCount": 1739378,
+        "memberCount": 1740041,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -142,7 +168,7 @@
           "displayName": "chillthrill709"
         },
         "shout": null,
-        "memberCount": 18949407,
+        "memberCount": 18951223,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -167,7 +193,7 @@
           "displayName": "UltrawGames"
         },
         "shout": null,
-        "memberCount": 807248,
+        "memberCount": 807426,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -193,7 +219,7 @@
           "displayName": "Games"
         },
         "shout": null,
-        "memberCount": 13585315,
+        "memberCount": 13585393,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -208,5 +234,5 @@
       "isPrimaryGroup": true
     }
   ],
-  "updated": "2026-12-30T13:32:43.976017Z"
+  "updated": "2026-12-30T23:47:02.095451Z"
 }
