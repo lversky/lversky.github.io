@@ -8,7 +8,7 @@
     "name": "hydro_ex3",
     "displayName": "LzveAtlas"
   },
-  "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6469A194AD9CA5D4416EB203A6E9B145-Png/420/420/AvatarHeadshot/Png/noFilter",
+  "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9ECF0BBEBA4BC9A3CE29CE47271BCC11-Png/420/420/AvatarHeadshot/Png/noFilter",
   "games": [
     {
       "id": 10652994483,
@@ -30,6 +30,32 @@
   "groups": [
     {
       "group": {
+        "id": 981473112,
+        "name": "DEVTEC STUDIOS",
+        "description": "A nomadic game development studio, based in the freezing nordic creating games through nefarious and malicious means...",
+        "owner": {
+          "hasVerifiedBadge": true,
+          "userId": 173626959,
+          "username": "Callethepro",
+          "displayName": "Callethepro"
+        },
+        "shout": null,
+        "memberCount": 2582312,
+        "isBuildersClubOnly": false,
+        "publicEntryAllowed": true,
+        "hasVerifiedBadge": true,
+        "hasSocialModules": true
+      },
+      "role": {
+        "id": 12884901889,
+        "name": "Member",
+        "rank": 1,
+        "isBase": true,
+        "color": 0
+      }
+    },
+    {
+      "group": {
         "id": 138569673,
         "name": "LethaIStudios",
         "description": "Welcome to LethalStudios! We make games full of big progression and crazy upgrades.\n\n\ud83d\udcbb Build a Crypto Farm (NEW): start in a dorm with one laptop and build mining rigs part by part until you own a bunker full of them. Crack the code on Dusty Dave's lost drive, survive blackouts and UFOs on Rig Street, and join live events every 30 minutes.\n\n\ud83e\udd5a Slingshot Eggs for Animals: sling eggs across the map, hatch GIANT animals and chase the 1 in 1,000,000,000 Celestial.\n\nJoin the group for FREE 2x mining every day in Build a Crypto Farm!\nBe kind and have fun. Suggestions are always welcome!",
@@ -40,7 +66,7 @@
           "displayName": "lethalosu"
         },
         "shout": null,
-        "memberCount": 46294,
+        "memberCount": 46653,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": false,
@@ -66,7 +92,7 @@
           "displayName": "Tijoro"
         },
         "shout": null,
-        "memberCount": 1682369,
+        "memberCount": 1684743,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -91,7 +117,7 @@
           "displayName": "JonathanPorkJunior"
         },
         "shout": null,
-        "memberCount": 66645,
+        "memberCount": 66791,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": false,
@@ -117,7 +143,7 @@
           "displayName": "Doub"
         },
         "shout": null,
-        "memberCount": 2341,
+        "memberCount": 2376,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": false,
@@ -143,7 +169,7 @@
           "displayName": "AlreadyArrivedHolder"
         },
         "shout": null,
-        "memberCount": 1742281,
+        "memberCount": 1742662,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -168,7 +194,7 @@
           "displayName": "chillthrill709"
         },
         "shout": null,
-        "memberCount": 18957060,
+        "memberCount": 18958881,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -193,7 +219,7 @@
           "displayName": "UltrawGames"
         },
         "shout": null,
-        "memberCount": 807854,
+        "memberCount": 807889,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -219,7 +245,7 @@
           "displayName": "Games"
         },
         "shout": null,
-        "memberCount": 13585612,
+        "memberCount": 13585676,
         "isBuildersClubOnly": false,
         "publicEntryAllowed": true,
         "hasVerifiedBadge": true,
@@ -234,5 +260,5 @@
       "isPrimaryGroup": true
     }
   ],
-  "updated": "2026-12-31T23:02:55.771860Z"
+  "updated": "2027-01-01T04:59:17.901532Z"
 }
